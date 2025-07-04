@@ -16,4 +16,4 @@ Interested in contributing to Yonky? Here's how to build and run it locally.
 ## 📦 Install Dependencies
 
 ```bash
-pip install pyqt5 pyinstaller```
+pip install pyqt5 pyinstalle
