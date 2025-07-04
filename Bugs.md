@@ -1,4 +1,4 @@
-# ⚠️ Known Issues – Yonky v0.9.1.1
+# ⚠️ Known Issues – Yonky v0.9.1.
 
 These are bugs or incomplete features identified in the current release.
 
